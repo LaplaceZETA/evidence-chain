@@ -7,6 +7,8 @@
 
 **Primary-source verification, default-skeptic falsification, and closed-doors failure memory for AI coding & research agents.**
 
+![evidence-chain 10-second verification demo](./assets/evidence_chain_demo_minimal.gif)
+
 ## Why
 AI agents routinely repeat unverified secondary summaries, over-state confidence after a single trial, and retry approaches that already failed in previous sessions. `evidence-chain` enforces three deterministic guardrails with zero external dependencies:
 
